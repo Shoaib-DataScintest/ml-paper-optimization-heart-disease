@@ -45,7 +45,7 @@ By refining the pipeline and utilizing optimized hyperparameters, our implementa
 
 ---
 ## 🚀 Novel Contribution: XGBoost Integration
-While traditional models achieved high raw accuracy, medical applications dictate a critical need to eliminate **False Negatives** (missed diagnoses). XGBoost was introduced to specifically minimize clinical risk by utilizing sequential gradient boosting ($300$ shallow estimators, $\text{learning\_rate} = 0.05$, $\text{max\_depth} = 3$).
+While traditional models achieved high raw accuracy, medical applications dictate a critical need to eliminate **False Negatives** (missed diagnoses). XGBoost was introduced to specifically minimize clinical risk by utilizing sequential gradient boosting ($200$ shallow estimators, $\text{learning\_rate} = 0.05$, $\text{max\_depth} = 3$).
 
 ### Why This Matters Clinically
 * **Optimized Recall:** Achieved **92.9% Recall** on the test boundary, minimizing missed positive cases to just 2 out of 28 high-risk patients.
